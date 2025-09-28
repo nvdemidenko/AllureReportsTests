@@ -9,7 +9,7 @@ import static org.openqa.selenium.By.linkText;
 
 public class WebStepsTest {
 
-    @Step("Открываем главную страницу")
+    @Step("Открываем mainPage")
     public void openMainPage() {
         open("https://github.com");
     }
