@@ -21,7 +21,7 @@ public class SelenideTest {
         $("input#query-builder-test").sendKeys("nvdemidenko/AllureReportsTests");
         $("input#query-builder-test").submit();
 
-        $(linkText("kenzinaAA/homework_guru3")).click();
+        $(linkText("nvdemidenko/AllureReportsTests")).click();
         $("#issues-tab").click();
         $("[data-tab-item='i1issues-tab']").shouldHave(text("Issues"));
     }
