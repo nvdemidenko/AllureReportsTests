@@ -40,7 +40,7 @@ public class LambdaStepsTest {
     @Test
     public void testAnnotatedStep() {
         SelenideLogger.addListener("allure", new AllureSelenide());
-        test.WebStepsTest steps = new test.WebStepsTest();
+        WebStepsTest steps = new WebStepsTest();
 
         steps.openMainPage();
         steps.searchButtonAndRepository(REPOSITORY);
