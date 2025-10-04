@@ -29,7 +29,7 @@ compileTestJava{
 
 dependencies {
     testImplementation(
-            'org.junit.jupiter:junit-jupiter-api:5.9.0',
+            'org.junit.jupiter:junit-jupiter:5.9.0',
             'com.codeborne:selenide:7.9.4',
             'io.qameta.allure:allure-selenide:2.29.0'
     )
